@@ -1,0 +1,31 @@
+export const CONFIG = {
+  WIDTH: 1280,
+  HEIGHT: 720,
+  MAX_FLOORS: 9,
+  START_HP: 72,
+  START_ENERGY: 3,
+  START_GOLD: 95,
+  HAND_LIMIT: 10,
+  DRAW_PER_TURN: 5,
+};
+
+export const COLORS = {
+  bg: '#0b1d2d',
+  bgDark: '#06101a',
+  panel: '#102a43',
+  panelBorder: '#243b53',
+  text: '#f0f4f8',
+  textDim: '#829ab1',
+  coral: '#e06f54',
+  teal: '#20a4f3',
+  gold: '#f6c90e',
+  energy: '#33dcff',
+  hp: '#e53e3e',
+  block: '#3182ce',
+  brine: '#38a169',
+  weak: '#d69e2e',
+  vulnerable: '#9f7aea',
+  cardBg: '#fdfbf7',
+  cardBorder: '#c29b38',
+  cardText: '#102a43',
+};

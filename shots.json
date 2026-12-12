@@ -1,0 +1,6 @@
+[
+  {"file": "1-combat.jpg", "url": "http://localhost:8080/game/index.html?shot=combat&seed=7"},
+  {"file": "2-map.jpg", "url": "http://localhost:8080/game/index.html?shot=map&seed=7"},
+  {"file": "3-reward.jpg", "url": "http://localhost:8080/game/index.html?shot=reward&seed=7"},
+  {"file": "4-title.jpg", "url": "http://localhost:8080/game/index.html?shot=title&seed=7"}
+]

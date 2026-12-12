@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tidebinder - Roguelike Deckbuilder</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: #07131e;
+      color: #e2f0fb;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100vw;
+      height: 100vh;
+      overflow: hidden;
+      user-select: none;
+    }
+    #game-container {
+      position: relative;
+      width: 1280px;
+      height: 720px;
+      box-shadow: 0 16px 48px rgba(0,0,0,0.8);
+      border: 2px solid #1a3c5a;
+      border-radius: 8px;
+      background: #0b1d2d;
+      overflow: hidden;
+    }
+    canvas {
+      display: block;
+      width: 1280px;
+      height: 720px;
+      background: linear-gradient(135deg, #0b1d2d 0%, #06101a 100%);
+      cursor: crosshair;
+    }
+  </style>
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="gameCanvas" width="1280" height="720"></canvas>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
